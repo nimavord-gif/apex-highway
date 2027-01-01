@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Chakra Petch", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    background-color: #0d1015;
+    color: #f4f5f7;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Crisp subtle speed lines overlay triggered at high speed / nitro */
+@keyframes speedline-drift {
+  0% {
+    transform: translate(-50%, -50%) scale(0.92) rotate(0deg);
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.78;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1.08) rotate(2deg);
+    opacity: 0.4;
+  }
+}
+
+.speed-lines-active {
+  animation: speedline-drift 0.35s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .speed-lines-active {
+    animation: none;
+  }
+}
