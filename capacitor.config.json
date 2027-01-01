@@ -1,0 +1,8 @@
+{
+  "appId": "com.apexhighway.racing",
+  "appName": "Apex Highway",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#0d1015"
+  }
+}
